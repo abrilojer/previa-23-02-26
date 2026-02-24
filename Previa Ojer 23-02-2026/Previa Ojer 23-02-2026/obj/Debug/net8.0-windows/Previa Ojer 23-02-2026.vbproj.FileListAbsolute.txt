@@ -1,0 +1,6 @@
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa_Ojer_23_02_2026.Form1.resources
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa Ojer 23-02-2026.vbproj.GenerateResource.cache
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa Ojer 23-02-2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa Ojer 23-02-2026.AssemblyInfoInputs.cache
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa Ojer 23-02-2026.AssemblyInfo.vb
+C:\Users\PC-1\source\repos\Previa Ojer 23-02-2026\Previa Ojer 23-02-2026\obj\Debug\net8.0-windows\Previa Ojer 23-02-2026.vbproj.CoreCompileInputs.cache
